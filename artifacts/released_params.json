@@ -94,7 +94,6 @@
   },
   "config": {
     "source_dir": "submission_results_from_eval_server/submission_fd_epoch100_1280_iou05_b",
-    "pseudo_dir": "runs/pseudo_labels/seq2_seq17_seq22_seq54_seq66_chat_fix_v8",
     "use_hog_reid": false,
     "max_evals_per_seq": 0,
     "n_iterations": 4,

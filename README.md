@@ -12,10 +12,11 @@ Verified result:
 
 What is included:
 - Exact released refinement code in `method/targeted_fix_v3_fasttracker.py`
+- FD dataset creation code in `fd_dataset/make_fd_dataset.py`
+- FD dataset tutorial in `fd_dataset/README.md`
 - Exact saved per-sequence parameters in `artifacts/released_params.json`
 - Exact base submission inputs in `artifacts/base_submission/`
 - Exact released submission outputs in `artifacts/released_submission/`
-- Exact pseudo-label tuning targets in `artifacts/pseudo_labels/`
 - Detector checkpoint metadata in `artifacts/detector_metadata.json`
 - Detector checkpoint `weights/fd_epoch100.pt`
 
@@ -32,7 +33,7 @@ python scripts/reproduce_from_saved_params.py \
   --zip-path outputs/submission_fd_epoch100_fasttracker_reproduced.zip
 ```
 
-The reproduction script does not retune on pseudo labels. It applies the already-selected per-sequence parameters from the released run and checks file hashes against the bundled released submission.
+The reproduction script applies the fixed released per-sequence parameters and checks file hashes against the bundled released submission.
 
 Method summary:
 - Detector: YOLOv11s checkpoint `fd_epoch100.pt`
@@ -42,7 +43,20 @@ Method summary:
 
 Provenance note:
 - The repository reproduces the released submission from the bundled base MOT files. It is therefore sufficient for exact output verification.
-- The pseudo labels are included for tuning provenance only.
+- The released reproduction path has no pseudo-label dependency.
+
+FD dataset creation:
+```bash
+python fd_dataset/make_fd_dataset.py \
+  --data-root /path/to/tmot_dataset_challenge \
+  --output-root /path/to/tmot_dataset_challenge_fd \
+  --recipe fd3_signed \
+  --target thermal \
+  --splits train val \
+  --link-labels
+```
+
+This creates the 3-channel frame-difference inputs used by the detector checkpoint. The step-by-step explanation is in `fd_dataset/README.md`.
 
 GitHub sharing:
 - This repository is intended to be pushed to `https://github.com/danjos959595/2026tpmot`.

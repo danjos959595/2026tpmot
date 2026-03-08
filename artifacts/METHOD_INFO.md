@@ -20,7 +20,8 @@
 - Applied run config: `runs/targeted_fix_v3_fasttracker_nohog_cpw/params.json`
 - Method summary:
   - FastTracker-inspired tracklet refinement
-  - Per-sequence targeted merge/search on pseudo labels
+  - Fixed released per-sequence merge settings for seq17 and seq66
   - center-proximity term available in script, but selected best-balanced config used `cp_weight=0.0`
   - no HOG ReID (`use_hog_reid=false`)
   - source predictions came from `submission_fd_epoch100_1280_iou05_b`
+  - released reproduction path does not require pseudo labels
