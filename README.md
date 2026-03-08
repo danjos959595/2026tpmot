@@ -2,6 +2,9 @@
 
 This repository reproduces the exact FastTracker-style TP-MOT submission that was verified on the server as `submission_fd_epoch100_fasttracker_`.
 
+GitHub remote:
+- `https://github.com/danjos959595/2026tpmot`
+
 Verified result:
 - Server `MOTA`: `0.7370867768595042`
 - Server `IDF1`: `0.6936670458854759`
@@ -42,9 +45,4 @@ Provenance note:
 - The pseudo labels are included for tuning provenance only.
 
 GitHub sharing:
-- This folder is initialized as a standalone git repository locally.
-- To publish it, add a remote and push:
-```bash
-git remote add origin <your-github-url>
-git push -u origin main
-```
+- This repository is intended to be pushed to `https://github.com/danjos959595/2026tpmot`.
