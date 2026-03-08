@@ -1,0 +1,162 @@
+{
+  "per_seq": {
+    "seq17": {
+      "threshold": 7.75,
+      "max_gap": 50,
+      "max_overlap": 0,
+      "cp_min": 0.5,
+      "cp_weight": 0.0,
+      "hog_min_area": 0.0,
+      "hog_weight": 0.0,
+      "app_sim_min": 0.0,
+      "idf1": 0.9718076285240465,
+      "mota": 0.9874587458745875,
+      "num_switches": 4.0,
+      "precision": 1.0,
+      "recall": 0.9900990099009901
+    },
+    "seq2": {
+      "threshold": null,
+      "max_gap": null,
+      "max_overlap": null,
+      "cp_min": null,
+      "cp_weight": null,
+      "hog_min_area": null,
+      "hog_weight": null,
+      "app_sim_min": null,
+      "idf1": 0.9965836993655441,
+      "mota": 0.9980478282088824,
+      "num_switches": 4.0
+    },
+    "seq22": {
+      "threshold": null,
+      "max_gap": null,
+      "max_overlap": null,
+      "cp_min": null,
+      "cp_weight": null,
+      "hog_min_area": null,
+      "hog_weight": null,
+      "app_sim_min": null,
+      "idf1": 0.9775280898876404,
+      "mota": 0.9979570990806946,
+      "num_switches": 2.0
+    },
+    "seq47": {
+      "threshold": null,
+      "max_gap": null,
+      "max_overlap": null,
+      "cp_min": null,
+      "cp_weight": null,
+      "hog_min_area": null,
+      "hog_weight": null,
+      "app_sim_min": null,
+      "idf1": 1.0,
+      "mota": 1.0,
+      "num_switches": 0.0
+    },
+    "seq54": {
+      "threshold": null,
+      "max_gap": null,
+      "max_overlap": null,
+      "cp_min": null,
+      "cp_weight": null,
+      "hog_min_area": null,
+      "hog_weight": null,
+      "app_sim_min": null,
+      "idf1": 0.9237445753254805,
+      "mota": 0.9975201487910725,
+      "num_switches": 4.0
+    },
+    "seq66": {
+      "threshold": 5.25,
+      "max_gap": 50,
+      "max_overlap": 0,
+      "cp_min": 0.5,
+      "cp_weight": 0.0,
+      "hog_min_area": 0.0,
+      "hog_weight": 0.0,
+      "app_sim_min": 0.0,
+      "idf1": 0.9082260772243984,
+      "mota": 0.9669239250275634,
+      "num_switches": 6.0,
+      "precision": 1.0,
+      "recall": 0.9702315325248071
+    }
+  },
+  "overall": {
+    "idf1": 0.9721065940478506,
+    "mota": 0.9930938154729573,
+    "num_switches": 20.0,
+    "num_false_positives": 0.0,
+    "num_misses": 69.0,
+    "precision": 1.0,
+    "recall": 0.994645767052068
+  },
+  "config": {
+    "source_dir": "submission_results_from_eval_server/submission_fd_epoch100_1280_iou05_b",
+    "pseudo_dir": "runs/pseudo_labels/seq2_seq17_seq22_seq54_seq66_chat_fix_v8",
+    "use_hog_reid": false,
+    "max_evals_per_seq": 0,
+    "n_iterations": 4,
+    "seed": 11,
+    "max_gap_grid": [
+      50,
+      100,
+      200
+    ],
+    "max_overlap_grid": [
+      0,
+      1,
+      3
+    ],
+    "cp_min_grid": [
+      0.5,
+      0.7
+    ],
+    "cp_weight_grid": [
+      0.0,
+      0.8
+    ],
+    "threshold_grid": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75
+    ],
+    "hog_min_area_grid": [
+      0.0
+    ],
+    "hog_weight_grid": [
+      0.0
+    ],
+    "app_sim_min_grid": [
+      0.0
+    ]
+  }
+}
